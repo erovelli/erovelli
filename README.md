@@ -14,7 +14,7 @@ Local-first file organizer that classifies by content, not extension. 11-crate h
 
 ~60 GB of raw HHS Medicaid dental claims + NPPES data → a ~6 MB static interactive choropleth. State, county, and ZIP3 utilization across all 12 CDT/ADA procedure categories, 2018–2024, with monthly drill-down, per-enrollee rates, and PNG/JPEG/CSV export.
 
-🛠️ **[utils](https://github.com/erovelli/utils)** · `Rust → WebAssembly` · [Live](https://utils.erovelli.github.io)
+🛠️ **[utils](https://github.com/erovelli/utils)** · `Rust → WebAssembly` · [Live](https://utils.erovel.li)
 
 Small browser tools compiled from Rust. No tracking, no ads, no data collection.
 
